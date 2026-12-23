@@ -1,0 +1,10 @@
+:root {
+  --sick-background: url("https://i.imgur.com/ljaqVyf.jpg");
+}
+
+body {
+  background-image: var(--sick-background);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
