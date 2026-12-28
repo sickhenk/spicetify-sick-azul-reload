@@ -1,1 +1,19 @@
-{"authors":[{"name":"Sick","url":"https://www.instagram.com/essiiceka/"}],"description":"Tema azul Persona 3 Reload com foto de fundo em tela cheia e cards translúcidos sem borda.","name":"Sick Azul Reload","preview":"preview.jpg","readme":"README.md","schemes":"color.ini","tags":["persona","blue","background"],"usercss":"user.css"}
+{
+  "authors": [
+    {
+      "name": "Sick",
+      "url": "https://www.instagram.com/essiiceka/"
+    }
+  ],
+  "description": "Persona 3 Reload em azul-marinho, branco e ciano. Fundo estático 4K, cartões translúcidos e contraste reforçado. Filtros de início opcionais via Morphe.",
+  "name": "Sick Azul Reload",
+  "preview": "122010.jpg",
+  "readme": "README.md",
+  "schemes": "color.ini",
+  "tags": [
+    "persona",
+    "blue",
+    "background"
+  ],
+  "usercss": "user.css"
+}
